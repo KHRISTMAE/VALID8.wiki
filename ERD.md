@@ -18,3 +18,5 @@ Attributes: Properties of entities (e.g., customer name, product price).
 Relationships: Represented by lines connecting entities.
 Cardinality: Indicates the number of instances of one entity that can relate to another (e.g., one-to-one, one-to-many, many-to-many).
 ERDs are fundamental in database design, helping to ensure that databases are structured efficiently and accurately.
+
+https://github.com/KHRISTMAE/VALID8/tree/main/ERD
