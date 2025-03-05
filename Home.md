@@ -5,4 +5,4 @@
 
 ## 📌 Table of Contents
 - 📜 Project Overview (https://github.com/KHRISTMAE/VALID8/wiki/Project-Overview)
-- 📊 ERD (Entity Relationship Diagram) (
+- 📊 ERD (Entity Relationship Diagram) (https://github.com/KHRISTMAE/VALID8/wiki/ERD)
