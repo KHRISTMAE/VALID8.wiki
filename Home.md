@@ -6,5 +6,6 @@
 ## 📌 Table of Contents
 - 📜 Project Overview (https://github.com/KHRISTMAE/VALID8/wiki/Project-Overview)
 - 📊 ERD (Entity Relationship Diagram) (https://github.com/KHRISTMAE/VALID8/wiki/ERD)
-- 🖼️Wireframes ()
+- 🖼️Wireframes (https://github.com/KHRISTMAE/VALID8/wiki/Wireframes)
 - ADR (Architecture Design Record)
+ 
