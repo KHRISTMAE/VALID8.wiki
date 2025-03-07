@@ -28,7 +28,7 @@
 
 ## ERD Version 2
 
-- https://github.com/KHRISTMAE/VALID8/blob/main/ERD/ERD%20v.2.jpg
+- (https://github.com/KHRISTMAE/VALID8/blob/main/ERD/ERD%20V.2.jpg)
 
 - Version 2 ERD introduces several enhancements and refinements compared to Version 1, making the system more structured and improving its ability to handle user roles, facial recognition, and event attendance.
 
